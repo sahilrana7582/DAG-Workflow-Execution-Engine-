@@ -5,9 +5,11 @@
 *.key
 
 # Build output
+# NOTE: leading slash anchors these to the module root. An unanchored `helios`
+# would also match the cmd/helios/ directory and silently hide its source.
 /bin/
 /dist/
-helios
+/helios
 
 # Go test + profiling artifacts
 *.test

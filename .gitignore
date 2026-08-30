@@ -1,0 +1,6 @@
+# Repo-root ignores. Language-specific ignores live in go/.gitignore and
+# (later) java/.gitignore.
+
+.DS_Store
+.idea/
+.vscode/
