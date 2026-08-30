@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Build output
+/bin/
+/dist/
+helios
+
+# Go test + profiling artifacts
+*.test
+*.out
+coverage.*
+*.prof
+cpu.pprof
+mem.pprof
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
